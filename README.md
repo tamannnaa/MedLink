@@ -39,8 +39,8 @@ Ensure you have the following installed:
 ## Installation 🔨
    1. Clone the repository:
       ```bash
-      git clone https://github.com/your-username/doctor-patient-portal.git
-      cd doctor-patient-portal
+      git clone https://github.com/your-username/Medlink.git
+      cd Medlink
    2. Install dependencies:
       ```bash
       npm install
